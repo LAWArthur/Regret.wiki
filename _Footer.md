@@ -1,3 +1,3 @@
-2020,&copy;LAWArthur
+2020, &copy;LAWArthur
 
 All rights Reserved.
